@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FOOD_BY_N Menu</title>
+  <!-- Font Awesome for WhatsApp icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <!-- Google Fonts: Pacifico for a fancy, attractive header -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #111;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      background-image: url('download (10).jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+    }
+
+    header {
+      background-color: #ff7b00;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .fancy-header {
+      font-family: 'Pacifico', cursive, Arial, sans-serif;
+      font-size: 2.7em;
+      color: #fff;
+      letter-spacing: 2px;
+      margin-bottom: 0;
+      font-style: italic;
+      text-shadow: 2px 4px 12px #00000055, 0 2px 0 #ff7b00;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section h2 {
+      color: #ff7b00;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #ff7b00;
+      padding-bottom: 5px;
+      background: rgba(0,0,0,0.7);
+      border-radius: 8px;
+      display: inline-block;
+      padding: 8px 24px 8px 24px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    }
+
+    .columns {
+      display: flex;
+      gap: 40px;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .platter {
+      margin-bottom: 25px;
+      background: #1a1a1a;
+      border-radius: 12px;
+      padding: 18px 15px 15px 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+      margin-right: 0;
+      margin-left: 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      min-width: 320px;
+      max-width: 420px;
+      flex: 1 1 350px;
+    }
+
+    .platter h3 {
+      color: #ffd700;
+      margin: 10px 0 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .platter-price {
+      color: #ffd700;
+      background: rgba(0,0,0,0.7);
+      border-radius: 6px;
+      padding: 2px 12px;
+      font-size: 1em;
+      margin-left: 10px;
+      font-weight: bold;
+      min-width: 55px;
+      text-align: right;
+      display: inline-block;
+    }
+
+    .platter-img-round {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 10px;
+      border: 3px solid #ff7b00;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+      flex-shrink: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .custom-list li {
+      list-style: circle;
+    }
+
+    .contact {
+      background-color: #222;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #ff7b00;
+    }
+
+    .contact h2 {
+      color: #ff7b00;
+    }
+
+    .note {
+      color: red;
+      font-weight: bold;
+    }
+
+    /* WhatsApp floating button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 30px;
+      right: 30px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 36px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .whatsapp-float:hover {
+      background-color: #128c7e;
+      color: #fff;
+      text-decoration: none;
+    }
+    .whatsapp-float span {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .columns {
+        flex-direction: column;
+        gap: 0;
+      }
+      .platter {
+        max-width: 100%;
+        min-width: 0;
+        margin-bottom: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative;">
+      <!-- Curved FOOD_BY_N text in italics, curve up, fancy font -->
+      <svg width="420" height="90" viewBox="0 0 420 90" style="margin-bottom:0; z-index:1;">
+        <path id="curveup" d="M30,70 Q210,10 390,70" fill="transparent"/>
+        <text width="420" style="font-size:2.7em; fill:#fff; font-style:italic; font-family:'Pacifico', cursive, Arial, sans-serif; letter-spacing:2px;">
+          <textPath xlink:href="#curveup" startOffset="10%">
+            FOOD_BY_N
+          </textPath>
+        </text>
+      </svg>
+      <div style="margin-top:12px;">
+        <span style="background:rgba(0,0,0,0.7); color:#ff7b00; border-radius:8px; padding:8px 24px; font-weight:bold; margin-right:12px;">
+          Platter for One
+        </span>
+        <span style="background:rgba(0,0,0,0.7); color:#ff7b00; border-radius:8px; padding:8px 24px; font-weight:bold;">
+          Platter for Sharing
+        </span>
+      </div>
+      <div style="height:8px;"></div>
+    </div>
+  </header>
+
+  <!-- Platter for One -->
+  <section class="section">
+    <h2>Platter for One</h2>
+    <div class="columns">
+      <div class="platter">
+        <img class="platter-img-round" src="download (12).jpg" alt="Braai Delight Platter"/>
+        <div>
+          <h3>Braai Delight Platter <span class="platter-price" style="float:right;">R150</span></h3>
+          <ul class="custom-list">
+            <li>2 Boerewors sausages</li>
+            <li>1 Steak slice (120g)</li>
+            <li>2 Chicken Skewers</li>
+            <li>1 Pork chop</li>
+            <li>Chakalaka on the side</li>
+            <li>Fries (small serving)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="platter">
+        <img class="platter-img-round" src="download (11).jpg" alt="Meat Love’s Platter"/>
+        <div>
+          <h3>Meat Love’s Platter <span class="platter-price" style="float:right;">R180</span></h3>
+          <ul class="custom-list">
+            <li>2 Boerewors sausages</li>
+            <li>1 Steak slice (150g)</li>
+            <li>2 Chicken drumettes</li>
+            <li>2 Sosaties</li>
+            <li>Chakalaka on the side</li>
+            <li>Roasted potatoes (small serving)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="columns">
+      <div class="platter">
+        <img class="platter-img-round" src="download (9).jpg" alt="Sosaties Feast Platter"/>
+        <div>
+          <h3>Sosaties Feast Platter <span class="platter-price" style="float:right;">R160</span></h3>
+          <ul class="custom-list">
+            <li>4 Sosaties (assorted meats)</li>
+            <li>1 Boerewors sausage</li>
+            <li>2 Pork ribs</li>
+            <li>Chakalaka on the side</li>
+            <li>Roasted potatoes (small serving)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="platter">
+        <img class="platter-img-round" src="Hearty Mixed Grill Platter with Crispy Fries.jpg" alt="Steakhouse Platter"/>
+        <div>
+          <h3>Steakhouse Platter <span class="platter-price" style="float:right;">R210</span></h3>
+          <ul class="custom-list">
+            <li>1 Large Steak slice (250g)</li>
+            <li>2 Boerewors sausages</li>
+            <li>2 Lamb chops</li>
+            <li>Fries (small serving)</li>
+            <li>Roasted potatoes (large serving)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="columns">
+      <div class="platter">
+        <img class="platter-img-round" src="download (7).jpg" alt="Customized Platter for one"/>
+        <div>
+          <h3>Customized Platter for one</h3>
+          <ul class="custom-list">
+            <li>Boerewors: R30 (per sausage)</li>
+            <li>Steak: R40 (per slice)</li>
+            <li>Chicken Skewers: R25 (per skewer)</li>
+            <li>Pork chops: R35 (per chop)</li>
+            <li>Lamb chops: R45 (per chop)</li>
+            <li>Sosaties: R30 (per skewer)</li>
+            <li>Chicken wings: R25 (per wings)</li>
+            <li>Chicken thighs: R25 (per thigh)</li>
+            <li>Chicken drumettes: R20 (each)</li>
+            <li>Chicken drumsticks: R20 (each)</li>
+            <li>Sides: Chakalaka R10</li>
+            <li>Fries: R30 small; R45 medium; R60 large</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platter for Sharing Section -->
+  <section class="section">
+    <h2>Platter for Sharing</h2>
+    <div class="columns">
+      <div class="platter">
+        <img class="platter-img-round" src="download (12).jpg" alt="Ultimate Braai Master Platter"/>
+        <div>
+          <h3>
+            Ultimate Braai Master Platter
+            <span class="platter-price">R250</span>
+          </h3>
+          <ul class="custom-list">
+            <li>Boerewors</li>
+            <li>Steak</li>
+            <li>Chicken skewers</li>
+            <li>Pork ribs</li>
+            <li>Sosaties (Skewers)</li>
+            <li>Chakalaka: Served on the side</li>
+          </ul>
+          <strong>SERVES: 4-6 PEOPLE</strong>
+        </div>
+      </div>
+      <div class="platter">
+        <img class="platter-img-round" src="download (11).jpg" alt="Meat Lover’s Delight Platter"/>
+        <div>
+          <h3>
+            Meat Lover’s Delight Platter
+            <span class="platter-price">R300</span>
+          </h3>
+          <ul class="custom-list">
+            <li>Boerewors</li>
+            <li>Steak</li>
+            <li>Chicken Drumettes</li>
+            <li>Pork chops</li>
+            <li>Sosaties (Skewers)</li>
+            <li>Chakalaka: Served on the side</li>
+          </ul>
+          <strong>SERVES: 4-6 PEOPLE</strong>
+        </div>
+      </div>
+    </div>
+    <div class="columns">
+      <div class="platter">
+        <img class="platter-img-round" src="download (9).jpg" alt="Cluckin’ Good Platter"/>
+        <div>
+          <h3>
+            Cluckin’ Good Platter
+            <span class="platter-price">R280</span>
+          </h3>
+          <ul class="custom-list">
+            <li>Drumettes</li>
+            <li>Wings</li>
+            <li>Drumsticks</li>
+            <li>Chicken skewers</li>
+            <li>Fries</li>
+          </ul>
+          <strong>SERVES: 3-4 PEOPLE</strong>
+        </div>
+      </div>
+      <div class="platter">
+        <img class="platter-img-round" src="Hearty Mixed Grill Platter with Crispy Fries.jpg" alt="Braai Feast Platter"/>
+        <div>
+          <h3>
+            Braai Feast Platter
+            <span class="platter-price">R350</span>
+          </h3>
+          <ul class="custom-list">
+            <li>Boerewors</li>
+            <li>Steak</li>
+            <li>Chicken thighs</li>
+            <li>Lamb chops</li>
+            <li>Sosaties</li>
+            <li>Chakalaka: Served on the side</li>
+          </ul>
+          <strong>SERVES: 4-6 PEOPLE</strong>
+        </div>
+      </div>
+    </div>
+    <div class="columns">
+      <div class="platter">
+        <img class="platter-img-round" src="download (7).jpg" alt="Customized Braai Platter"/>
+        <div>
+          <h3>Customized Braai Platter</h3>
+          <ul class="custom-list">
+            <li>Boerewors: R30 (per sausage)</li>
+            <li>Steak: R40 (per slice)</li>
+            <li>Chicken Skewers: R25 (per skewer)</li>
+            <li>Pork chops: R35 (per chop)</li>
+            <li>Lamb chops: R45 (per chop)</li>
+            <li>Sosaties: R30 (per skewer)</li>
+            <li>Chicken wings: R25 (per wings)</li>
+            <li>Chicken thighs: R25 (per thigh)</li>
+            <li>Chicken drumettes: R20 (each)</li>
+            <li>Chicken drumsticks: R20 (each)</li>
+          </ul>
+          <em>Create your own platter with your favorite meats.</em>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <div class="contact">
+    <h2>Place Your Order!!</h2>
+    <p>WhatsApp: <strong>071 816 4239</strong></p>
+    <p class="note" style="color:#ff7b00; font-size:1.15em; font-weight:bold; letter-spacing:1px;">
+      !!! DELIVERY FEE NOT INCLUDED !!!
+    </p>
+  </div>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/27718164239" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <div style="position:fixed; bottom:12px; right:30px; color:#fff; background:rgba(34,34,34,0.85); padding:4px 16px; border-radius:16px; font-size:1em; z-index:101; font-family:Arial,sans-serif;">
+    Chat with us on WhatsApp
+  </div>
+
+</body>
+</html>
